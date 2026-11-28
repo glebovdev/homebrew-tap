@@ -6,25 +6,25 @@ cask "somafm" do
     end
   end
 
-  version "0.2.10"
+  version "0.2.11"
 
   on_macos do
     on_arm do
-      sha256 "4d308448b871575329a4a4f99d1081ec912adf0a829e49aa9c8bc37482d9ac09"
+      sha256 "ad4bacf395fd1dc86fc7589fad9ba9570b62085ec15ab0f57e82b28a00f51021"
       url "https://github.com/glebovdev/somafm-cli/releases/download/v#{version}/somafm_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fede1ef2519d3abc6e5d09b1ffff9f43339898b736b90745d037310e582048e0"
+      sha256 "82026d768068cec0ed90cf91a45daacdadf65e181f356d6c4a9152ca0700c5cc"
       url "https://github.com/glebovdev/somafm-cli/releases/download/v#{version}/somafm_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0b49edce6fe0e17eba671c4b00a23c91c7c2f7c900174c7bedf113528f679bd9"
+      sha256 "f5c4e0e8a91d76bc8307457995b93df4019463bbb2a00f99de58d2602a0cdc06"
       url "https://github.com/glebovdev/somafm-cli/releases/download/v#{version}/somafm_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "90d23e211a1e6b473f148ec7fb07c3520c199885b1ef47283b0426f02d430485"
+      sha256 "5c6d147990d663a280d126e58bf4e6724a44f1d730cd7efeca51a0316fe10e6e"
       url "https://github.com/glebovdev/somafm-cli/releases/download/v#{version}/somafm_#{version}_linux_amd64.tar.gz"
     end
   end
